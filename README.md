@@ -12,9 +12,9 @@ Built by [Avraham Niazov](https://github.com/aviniazov7).
 
 ## Demo
 
-<video src="https://raw.githubusercontent.com/aviniazov7/trump-telegram-bot/main/docs/images/demo.mp4" width="300" controls autoplay loop muted playsinline></video>
+![Demo: a Trump post arriving in Hebrew on Telegram](docs/images/demo.gif)
 
-A Trump post arriving in Hebrew on Telegram, minutes after publication.
+A Trump post arriving in Hebrew on Telegram, minutes after publication. [Watch the full-quality video](docs/images/demo.mp4).
 
 ## What it does
 
