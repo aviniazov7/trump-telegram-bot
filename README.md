@@ -14,7 +14,7 @@ Built by [Avraham Niazov](https://github.com/aviniazov7).
 
 ![Demo: a Trump post arriving in Hebrew on Telegram](docs/images/demo.gif)
 
-A Trump post arriving in Hebrew on Telegram, minutes after publication. [Watch the full-quality video](docs/images/demo.mp4).
+A Trump post arriving in Hebrew on Telegram, minutes after publication.
 
 ## What it does
 
